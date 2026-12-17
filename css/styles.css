@@ -149,3 +149,7 @@ h1, h2, h3 { font-family: var(--display); font-stretch: 125%; font-weight: 800; 
 @media (max-width: 600px) { .stats { grid-template-columns: 1fr; } .brand { font-size: .9rem; } }
 .hero-grid > *, .hours-grid > *, .three-grid > * { min-width: 0; }
 @media (max-width: 600px) { .hero h1 { font-size: 2.05rem; } .menu-head h2 { font-size: 2.4rem; } .foot-mark { font-size: 2rem; } }
+
+/* real photos */
+.hero-img { aspect-ratio: 16 / 11; object-fit: cover; object-position: 40% 60%; }
+.tile-photo img { margin: -2rem -2rem 1.4rem; width: calc(100% + 4rem); max-width: none; height: 180px; object-fit: cover; }

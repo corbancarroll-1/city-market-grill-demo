@@ -9,7 +9,7 @@ Plain HTML, CSS and JS, no build step. Preview with `python3 -m http.server` and
 - **Motion:** staggered scroll reveals and count-up numbers, all switched off under `prefers-reduced-motion`.
 - **Accessibility:** semantic landmarks, skip link, keyboard menu (Escape closes), labelled form with inline errors, AA contrast. axe-core scan: 0 violations on desktop and mobile.
 - **Security:** strict Content-Security-Policy (no inline script/style, no third-party hosts), self-hosted fonts, headers in `_headers` (Netlify/Cloudflare) and `vercel.json`. Forms have a honeypot and client-side checks; they are demo-only and send nothing. Wire to a real endpoint and validate on the server before launch.
-- **Images:** illustrations stand in until real photos are pulled from the business's Google and Facebook listings (spots marked `IMAGE SLOT`).
+- **Images:** optimized WebP photos from the public Google Maps listing (contributor shots). Swap for the owner's own photos or get permission before launch.
 
 ## Pain points it answers
 - Nothing they own shows up in search, and the Toast ordering page is hard to find: **"Order online"** is in the header, the hero and under the menu.
